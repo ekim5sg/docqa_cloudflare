@@ -1,0 +1,12 @@
+{
+	"name": "docqa-worker",
+	"main": "src/index.js",
+	"compatibility_date": "2025-11-29",
+	"vectorize": [
+		{
+			"binding": "VECTORIZE",
+			"index_name": "docqa_index",
+			"remote": true
+		}
+	]
+}
